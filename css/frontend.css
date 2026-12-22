@@ -1,0 +1,5 @@
+/* Scores-owned action only; shared entry/list styling belongs to Entries. */
+.asCategoryConflict { max-width: 32rem; text-align: left; }
+.asCategoryConflict summary { cursor: pointer; }
+.asCategoryConflict .inputRow label { display: block; margin-bottom: 8px; }
+.asCategoryConflict textarea { width: 100%; box-sizing: border-box; }
